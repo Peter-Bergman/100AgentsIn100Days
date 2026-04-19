@@ -3,7 +3,7 @@ from fasthtml.common import *
 app, rt = fast_app(secret_key=None)
 
 @rt
-get_script():
+def get_script():
     with open("./script.js") as f:
         script_content = f.read()
     return Script(script_content)
