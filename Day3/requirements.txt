@@ -1,0 +1,2 @@
+groq==1.2.0
+python-fasthtml==0.13.3

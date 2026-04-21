@@ -1,0 +1,19 @@
+<button onclick="onStartRecording()">Start Recording</button>
+<button onclick="onStopRecording()">Stop Recording</button>
+
+<form id="upload-form" hx-post="/post_audio" hx-encoding="multipart/form-data" hx-target="#audio-table-body" hx-swap="beforeend">
+    <input type="file" id="recorded_file" name="recorded_file" accept="audio/*" hidden />
+    <button type="submit">Submit</button>
+</form>
+
+<table>
+    <thead>
+        <tr>
+            <th>Audio</th>
+            <th>Download</th>
+        </tr>
+    </thead>
+    <tbody id="audio-table-body">
+        <!-- Audio entries will be added here dynamically -->
+    </tbody>
+</table>
