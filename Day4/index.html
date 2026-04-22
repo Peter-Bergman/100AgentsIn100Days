@@ -1,0 +1,19 @@
+<button onclick="onStartConvo()">Start Conversation</button>
+<button onclick="onStopConvo()">Stop Conversation</button>
+
+<form id="upload-form" hx-post="/post_audio" hx-encoding="multipart/form-data" hx-target="#audio-player" hx-swap="outerHTML">
+    <input type="file" id="recorded_file" name="recorded_file" accept="audio/*" hidden />
+    <!-- <button type="submit">Submit</button> -->
+</form>
+
+<audio id="audio-player" hidden autoplay>
+    <!-- Hidden audio input -->
+</audio>
+
+<h2>Instructions:</h2>
+<ol>
+    <li>Click "Start Conversation" to begin recording your voice.</li>
+    <li>Say a Spanish verb in its infinitive form (i.e. "conjugar") very clearly.</li>
+    <li>The server will transcribe your audio input, generate conjugate the verb you said, and play the response as audio.</li>
+    <li>Click "Stop Conversation" to manually end the recording. Any recorded audio will be automatically submitted to the server for processing.</li>
+</ol>
