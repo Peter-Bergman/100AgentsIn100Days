@@ -1,0 +1,6 @@
+<form id="upload-form" hx-post="/post_audio" hx-encoding="multipart/form-data" hx-target="#audio-player" hx-swap="outerHTML">
+    <input type="file" id="recorded_file" name="recorded_file" accept="audio/*" hidden />
+    <!-- <button type="submit">Submit</button> -->
+</form>
+
+<audio id="audio-player" hidden autoplay>
