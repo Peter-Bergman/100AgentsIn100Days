@@ -1,0 +1,2 @@
+twiml-voice-agents==0.1.16
+httpx==0.28.1
